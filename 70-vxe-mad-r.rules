@@ -1,0 +1,2 @@
+# VXE MAD R 8K Dongle (WebHID configurator)
+KERNEL=="hidraw*", ATTRS{idVendor}=="373b", ATTRS{idProduct}=="1040", MODE="0660", TAG+="uaccess"
